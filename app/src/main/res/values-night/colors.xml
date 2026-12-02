@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    values-night/colors.xml  (variante MODE SOMBRE = mode par défaut de l'application)
+
+    Le dossier "values-night" est utilisé par Android quand le thème courant
+    est le mode sombre (Chapitre 3 : "Support de thèmes et du mode sombre").
+    ThemeHelper applique AppCompatDelegate.MODE_NIGHT_YES par défaut, donc ce
+    sont CES couleurs qui s'affichent au lancement de l'application.
+-->
+<resources>
+
+    <!-- Palette "nuit" -->
+    <color name="background">#0D1B2A</color>
+    <color name="surface">#1B263B</color>
+    <color name="textColor">#E8ECF3</color>
+    <color name="gold">#FFC857</color>
+    <color name="accentColor">#B39DDB</color>
+    <color name="successColor">#6FCF97</color>
+    <color name="errorColor">#EF8A8A</color>
+
+    <!-- Couleurs secondaires -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="grey">#8D99AE</color>
+
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    dimens.xml : les dimensions de l'application (Chapitre 3).
+    dp = marges / espacements  |  sp = tailles de police
+-->
+<resources>
+    <dimen name="padding_page">20dp</dimen>
+    <dimen name="margin_small">10dp</dimen>
+    <dimen name="margin_medium">20dp</dimen>
+    <dimen name="margin_large">30dp</dimen>
+    <dimen name="text_size_title">24sp</dimen>
+    <dimen name="text_size_label">16sp</dimen>
+    <dimen name="text_size_result">20sp</dimen>
+    <dimen name="button_height">48dp</dimen>
+    <dimen name="header_height">180dp</dimen>
+</resources>

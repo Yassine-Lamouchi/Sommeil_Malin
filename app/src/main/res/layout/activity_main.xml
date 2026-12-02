@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    activity_main.xml  ->  écran de saisie (MainActivity)
+    LinearLayout vertical (comme dans le TP2) :
+      - un en-tête ImageView
+      - un titre
+      - la question "à quelle heure dois-je me réveiller ?"
+      - l'heure de réveil : heures (0-23) + minutes (0-5, pas de 10 min)
+      - le profil : RadioGroup (du matin / du soir)
+      - le bouton CALCULER
+    Remarque : les SeekBar n'ont pas de texte, donc rien à traduire.
+-->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/padding_page"
+        tools:context=".vue.MainActivity">
+
+        <!-- En-tête illustré (lune + étoiles) -->
+        <ImageView
+            android:id="@+id/imgHeader"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/header_height"
+            android:contentDescription="@string/home_title"
+            android:scaleType="centerCrop"
+            android:src="@drawable/img_header" />
+
+        <!-- Titre -->
+        <TextView
+            style="@style/StyleTitre"
+            android:text="@string/main_title" />
+
+        <!-- Question : heure de réveil -->
+        <TextView
+            android:id="@+id/tvLabelReveil"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin_medium"
+            android:text="@string/label_wake_up"
+            android:textColor="@color/textColor"
+            android:textSize="@dimen/text_size_label" />
+
+        <!-- Valeur choisie : "Wake up at 06:00" -->
+        <TextView
+            android:id="@+id/tvReveil"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin_small"
+            android:textColor="@color/gold"
+            android:textSize="@dimen/text_size_result"
+            android:textStyle="bold"
+            tools:text="Wake up at 06:00" />
+
+        <!-- 1er SeekBar : les heures (0 à 23) -->
+        <SeekBar
+            android:id="@+id/sbHeure"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin_small"
+            android:max="23"
+            android:progress="6" />
+
+        <!-- 2e SeekBar : les minutes (0 à 5 -> 0, 10, 20, 30, 40, 50) -->
+        <SeekBar
+            android:id="@+id/sbMinute"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="5"
+            android:progress="0" />
+
+        <!-- Séparateur -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="@dimen/margin_medium"
+            android:background="@color/grey" />
+
+        <!-- Âge : SeekBar de 5 à 80 ans (offset 5) -->
+        <TextView
+            android:id="@+id/tvAge"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin_medium"
+            android:textColor="@color/textColor"
+            android:textSize="@dimen/text_size_label"
+            tools:text="Your age: 25 years" />
+
+        <SeekBar
+            android:id="@+id/sbAge"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin_small"
+            android:max="75"
+            android:progress="20" />
+
+        <!-- Profil : du matin / du soir -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin_medium"
+            android:text="@string/label_chronotype"
+            android:textColor="@color/textColor"
+            android:textSize="@dimen/text_size_label" />
+
+        <RadioGroup
+            android:id="@+id/rgChronotype"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin_small"
+            android:orientation="horizontal">
+
+            <RadioButton
+                android:id="@+id/rbtMatin"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:checked="true"
+                android:text="@string/rbt_morning"
+                android:textColor="@color/textColor"
+                android:textSize="@dimen/text_size_label" />
+
+            <RadioButton
+                android:id="@+id/rbtSoir"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:text="@string/rbt_evening"
+                android:textColor="@color/textColor"
+                android:textSize="@dimen/text_size_label" />
+
+        </RadioGroup>
+
+        <!-- Bouton : listener explicite dans MainActivity (TP3 étape 5) -->
+        <Button
+            android:id="@+id/btnCalculer"
+            style="@style/StyleBouton"
+            android:text="@string/btn_calculate" />
+
+    </LinearLayout>
+
+</ScrollView>

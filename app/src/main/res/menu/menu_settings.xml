@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    menu_settings.xml : menu des paramètres (les 3 petits points en haut à droite),
+    présent sur les 3 écrans car il est "gonflé" (inflate) dans BaseActivity.
+    Il contient deux sous-menus : Language et Theme.
+-->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/menu_language"
+        android:title="@string/menu_language">
+        <menu>
+            <group android:checkableBehavior="single">
+                <item
+                    android:id="@+id/menu_lang_en"
+                    android:title="@string/lang_en" />
+                <item
+                    android:id="@+id/menu_lang_fr"
+                    android:title="@string/lang_fr" />
+                <item
+                    android:id="@+id/menu_lang_ar"
+                    android:title="@string/lang_ar" />
+            </group>
+        </menu>
+    </item>
+
+    <item
+        android:id="@+id/menu_theme"
+        android:title="@string/menu_theme">
+        <menu>
+            <group android:checkableBehavior="single">
+                <item
+                    android:id="@+id/menu_theme_dark"
+                    android:title="@string/theme_dark" />
+                <item
+                    android:id="@+id/menu_theme_light"
+                    android:title="@string/theme_light" />
+            </group>
+        </menu>
+    </item>
+
+</menu>

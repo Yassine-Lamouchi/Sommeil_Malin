@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- strings.xml  ->  FRANÇAIS  (dossier values-fr) -->
+<resources>
+    <string name="app_name">Sommeil Malin</string>
+
+    <!-- Écran d'accueil (HomeActivity) -->
+    <string name="home_title">Sommeil Malin</string>
+    <string name="home_subtitle">Trouvez la meilleure heure pour vous coucher\net vous réveiller en pleine forme.</string>
+    <string name="btn_start">COMMENCER</string>
+    <string name="home_credits">Réalisé par Yassine Lamouchi &amp; Mohamed Khabou\nLSI3 2.1</string>
+
+    <!-- Écran de saisie (MainActivity) -->
+    <string name="main_title">Mon plan de sommeil</string>
+    <string name="label_wake_up">Heure de réveil</string>
+    <string name="wake_up_value">Réveil à %1$s</string>
+    <string name="label_age">Âge</string>
+    <string name="age_value">Votre âge : %1$d ans</string>
+    <string name="label_chronotype">Vous êtes plutôt…</string>
+    <string name="rbt_morning">Du matin</string>
+    <string name="rbt_evening">Du soir</string>
+    <string name="btn_calculate">CALCULER</string>
+
+    <!-- Écran de résultat (ConsultActivity) -->
+    <string name="result_title">Votre plan de sommeil</string>
+    <string name="result_sleep_at">Couchez-vous à %1$s</string>
+    <string name="result_cycles">%1$d cycles de sommeil de 90 minutes</string>
+    <string name="result_advice_title">Conseil</string>
+    <string name="btn_back">RETOUR</string>
+
+    <!-- Messages (Toast) -->
+    <string name="toast_error">Veuillez choisir votre profil avant de calculer.</string>
+
+    <!-- Conseils selon l'âge -->
+    <string name="advice_child">Un enfant a besoin de beaucoup de sommeil : gardez une routine calme et évitez les écrans 1 heure avant le coucher.</string>
+    <string name="advice_teen">Un adolescent a besoin d\'environ 9 heures de sommeil : essayez de garder la même heure de coucher chaque jour.</string>
+    <string name="advice_adult">Un adulte a besoin de 7 à 9 heures de sommeil : évitez le café après 16 h.</string>
+    <string name="advice_senior">Le sommeil devient plus léger avec l\'âge : une courte sieste à midi aide beaucoup.</string>
+
+    <!-- Menu de paramètres -->
+    <string name="settings">Paramètres</string>
+    <string name="menu_language">Langue</string>
+    <string name="menu_theme">Thème</string>
+    <string name="lang_en">Anglais</string>
+    <string name="lang_fr">Français</string>
+    <string name="lang_ar">Arabe</string>
+    <string name="theme_light">Mode clair</string>
+    <string name="theme_dark">Mode sombre</string>
+</resources>

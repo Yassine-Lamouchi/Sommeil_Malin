@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    activity_consult.xml  ->  écran de résultat (ConsultActivity)
+    Affiche : l'heure de coucher conseillée, le nombre de cycles et un conseil,
+    puis le bouton RETOUR (Intent avec retour, TP5.2).
+-->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/padding_page"
+        tools:context=".vue.ConsultActivity">
+
+        <!-- En-tête illustré -->
+        <ImageView
+            android:id="@+id/imgHeaderConsult"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/header_height"
+            android:contentDescription="@string/result_title"
+            android:scaleType="centerCrop"
+            android:src="@drawable/img_header" />
+
+        <!-- Titre -->
+        <TextView
+            style="@style/StyleTitre"
+            android:text="@string/result_title" />
+
+        <!-- Heure de coucher conseillée -->
+        <TextView
+            android:id="@+id/tvHeureCoucher"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin_medium"
+            android:gravity="center"
+            android:textColor="@color/gold"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            tools:text="Go to bed at 22:15" />
+
+        <!-- Nombre de cycles -->
+        <TextView
+            android:id="@+id/tvCycles"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin_small"
+            android:gravity="center"
+            android:textColor="@color/accentColor"
+            android:textSize="@dimen/text_size_label"
+            tools:text="5 sleep cycles of 90 minutes" />
+
+        <!-- Titre du conseil -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin_large"
+            android:text="@string/result_advice_title"
+            android:textColor="@color/gold"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <!-- Le conseil (texte envoyé par le modèle) -->
+        <TextView
+            android:id="@+id/tvConseil"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin_small"
+            android:background="@color/surface"
+            android:padding="@dimen/margin_medium"
+            android:textColor="@color/textColor"
+            android:textSize="@dimen/text_size_label"
+            tools:text="An adult needs 7 to 9 hours of sleep." />
+
+        <!-- Bouton RETOUR : Intent avec retour (TP5.2) -->
+        <Button
+            android:id="@+id/btnRetour"
+            style="@style/StyleBouton"
+            android:text="@string/btn_back" />
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    activity_home.xml  ->  écran d'accueil (HomeActivity)
+    RelativeLayout : un bloc titre + sous-titre, un bouton "START" et la signature
+    des étudiants sont les trois éléments de l'écran.
+    Le fond est l'image de nuit (drawable/home_background.png) : la lune est
+    dessinée dans le HAUT de l'image, le bloc de texte est donc centré dans la
+    moitié basse pour ne jamais la chevaucher.
+-->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/home_background"
+    android:padding="@dimen/padding_page"
+    tools:context=".vue.HomeActivity">
+
+    <!-- Bloc texte (titre + sous-titre) : centré verticalement -->
+    <LinearLayout
+        android:id="@+id/blocTitre"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:orientation="vertical">
+
+        <!-- Titre de l'application -->
+        <TextView
+            android:id="@+id/tvHomeTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="@string/home_title"
+            android:textColor="@color/gold"
+            android:textSize="32sp"
+            android:textStyle="bold" />
+
+        <!-- Sous-titre -->
+        <TextView
+            android:id="@+id/tvHomeSubtitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin_small"
+            android:gravity="center"
+            android:text="@string/home_subtitle"
+            android:textColor="@color/textColor"
+            android:textSize="@dimen/text_size_label" />
+
+    </LinearLayout>
+
+    <!-- Bouton principal : passage vers MainActivity (Intent sans retour, TP5.1) -->
+    <Button
+        android:id="@+id/btnCommencer"
+        style="@style/StyleBouton"
+        android:layout_width="match_parent"
+        android:layout_below="@id/blocTitre"
+        android:layout_marginTop="@dimen/margin_large"
+        android:text="@string/btn_start" />
+
+    <!-- Signature des étudiants (demandée) -->
+    <TextView
+        android:id="@+id/tvCredits"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:gravity="center"
+        android:text="@string/home_credits"
+        android:textColor="@color/accentColor"
+        android:textSize="14sp" />
+
+</RelativeLayout>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- strings.xml  ->  ARABE  (dossier values-ar) -->
+<resources>
+    <string name="app_name">نوم ذكي</string>
+
+    <!-- Écran d'accueil (HomeActivity) -->
+    <string name="home_title">نوم ذكي</string>
+    <string name="home_subtitle">اعرف أفضل وقت للنوم\nواستيقظ بكامل نشاطك.</string>
+    <string name="btn_start">ابدأ</string>
+    <string name="home_credits">إنجاز ياسين لموشي ومحمد خبو\nLSI3 2.1</string>
+
+    <!-- Écran de saisie (MainActivity) -->
+    <string name="main_title">خطة نومي</string>
+    <string name="label_wake_up">وقت الاستيقاظ</string>
+    <string name="wake_up_value">الاستيقاظ على الساعة %1$s</string>
+    <string name="label_age">العمر</string>
+    <string name="age_value">عمرك: %1$d سنة</string>
+    <string name="label_chronotype">أنت من النوع…</string>
+    <string name="rbt_morning">صباحي</string>
+    <string name="rbt_evening">مسائي</string>
+    <string name="btn_calculate">احسب</string>
+
+    <!-- Écran de résultat (ConsultActivity) -->
+    <string name="result_title">خطة نومك</string>
+    <string name="result_sleep_at">اذهب للنوم على الساعة %1$s</string>
+    <string name="result_cycles">%1$d دورات نوم مدة كل واحدة 90 دقيقة</string>
+    <string name="result_advice_title">نصيحة</string>
+    <string name="btn_back">رجوع</string>
+
+    <!-- Messages (Toast) -->
+    <string name="toast_error">يرجى اختيار نوعك قبل الحساب.</string>
+
+    <!-- Conseils selon l'âge -->
+    <string name="advice_child">يحتاج الطفل إلى نوم كثير: حافظ على روتين هادئ وابتعد عن الشاشات ساعة قبل النوم.</string>
+    <string name="advice_teen">يحتاج المراهق إلى حوالي 9 ساعات من النوم: حاول النوم في نفس الوقت كل يوم.</string>
+    <string name="advice_adult">يحتاج الشخص البالغ من 7 إلى 9 ساعات من النوم: تجنب القهوة بعد الرابعة مساء.</string>
+    <string name="advice_senior">يصبح النوم أخف مع التقدم في العمر: قيلولة قصيرة في الظهيرة تساعد كثيرا.</string>
+
+    <!-- Menu de paramètres -->
+    <string name="settings">الإعدادات</string>
+    <string name="menu_language">اللغة</string>
+    <string name="menu_theme">المظهر</string>
+    <string name="lang_en">الإنجليزية</string>
+    <string name="lang_fr">الفرنسية</string>
+    <string name="lang_ar">العربية</string>
+    <string name="theme_light">المظهر الفاتح</string>
+    <string name="theme_dark">المظهر الداكن</string>
+</resources>

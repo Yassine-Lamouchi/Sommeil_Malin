@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    colors.xml  (variante MODE CLAIR)
+
+    Android choisit automatiquement le bon fichier de couleurs selon le thème
+    (Chapitre 3 : "Support de thèmes et du mode sombre") :
+        values-night/colors.xml -> mode SOMBRE (notre mode par défaut)
+        values/colors.xml       -> mode CLAIR
+    Les deux fichiers utilisent les mêmes "name" : aucun code Java n'est
+    nécessaire, seule la valeur des couleurs change.
+-->
+<resources>
+
+    <!-- Palette "jour" -->
+    <color name="background">#F4F1EA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="textColor">#1B263B</color>
+    <color name="gold">#B8860B</color>
+    <color name="accentColor">#6A4C93</color>
+    <color name="successColor">#2E7D5B</color>
+    <color name="errorColor">#C0392B</color>
+
+    <!-- Couleurs secondaires -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="grey">#5C677D</color>
+
+</resources>
